@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+<style>
+body {
+font-family: Arial;
+background-color: lightblue;
+}
+h1 {
+text-align: center;
+color: darkblue;
+}
+form {
+background-color: white;
+width: 460px;
+margin: auto;
+padding: 20px;
+border: 2px solid black;
+border-radius: 10px;
+}
+label {
+display: inline-block;
+width: 140px;
+font-weight: bold;
+}
+input, textarea, select {
+padding: 5px;
+border: 1px solid gray;
+border-radius: 4px;
+}
+input[type="submit"] {
+background-color: green;
+color: white;
+padding: 8px 15px;
+border: none;
+}
+input[type="reset"] {
+background-color: red;
+color: white;
+padding: 8px 15px;
+border: none;
+
+4
+
+}
+</style>
+</head>
+<body>
+<h1>Student Registration Form</h1>
+<form>
+<label>Student Reg ID:</label>
+<input type="text" name="reg_id">
+<br><br>
+<label>Student Name:</label>
+<input type="text" name="student_name">
+<br><br>
+<label>Password:</label>
+<input type="password" name="password">
+<br><br>
+<label>Gender:</label>
+<input type="radio" name="gender" value="Male">Male
+<input type="radio" name="gender" value="Female">Female
+<input type="radio" name="gender" value="Other">Other
+<br><br>
+<label>Phone No:</label>
+<input type="tel" name="phone">
+<br><br>
+<label>Address:</label>
+<input type="text" name="address">
+
+5
+
+<br><br>
+<label>Department:</label>
+<input type="text" name="department">
+<br><br>
+<label>Courses:</label>
+<select name="course">
+<option value="">Select Course</option>
+<option value="MCA">MCA</option>
+<option value="MBA">MBA</option>
+<option value="MCom">M.Com</option>
+<option value="MSc">M.Sc</option>
+</select>
+<br><br>
+<label>Subject:</label>
+<input type="text" name="subject">
+<br><br>
+<label>Upload Your Resume:</label>
+<input type="file" name="resume">
+<br><br>
+<label>Feedback:</label>
+<textarea name="feedback" rows="7" cols="20"></textarea>
+<br><br>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</form>
+</body>
+</html

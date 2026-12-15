@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chess Board with Pawns</title>
+
+    <style>
+        body {
+            text-align: center;
+        }
+
+        .chess {
+            display: grid;
+            grid-template-columns: repeat(8, 60px);
+            width: 480px;
+            border: 2px solid black;
+            margin: auto;
+        }
+
+        .chess div {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px;
+        }
+
+        .black {
+            background-color: black;
+        }
+
+        .white {
+            background-color: white;
+        }
+
+        .blackpiece {
+            color: black;
+            -webkit-text-stroke: 1px white;
+        }
+
+        .whitepiece {
+            color: white;
+            -webkit-text-stroke: 1px black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Chess Board</h1>
+
+    <div class="chess">
+
+        <div class="white blackpiece">♜</div>
+        <div class="black blackpiece">♞</div>
+        <div class="white blackpiece">♝</div>
+        <div class="black blackpiece">♛</div>
+        <div class="white blackpiece">♚</div>
+        <div class="black blackpiece">♝</div>
+        <div class="white blackpiece">♞</div>
+        <div class="black blackpiece">♜</div>
+
+        <div class="black blackpiece">♟</div>
+        <div class="white blackpiece">♟</div>
+        <div class="black blackpiece">♟</div>
+        <div class="white blackpiece">♟</div>
+        <div class="black blackpiece">♟</div>
+        <div class="white blackpiece">♟</div>
+        <div class="black blackpiece">♟</div>
+        <div class="white blackpiece">♟</div>
+
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+
+        <div class="white whitepiece">♟</div>
+        <div class="black whitepiece">♟</div>
+        <div class="white whitepiece">♟</div>
+        <div class="black whitepiece">♟</div>
+        <div class="white whitepiece">♟</div>
+        <div class="black whitepiece">♟</div>
+        <div class="white whitepiece">♟</div>
+        <div class="black whitepiece">♟</div>
+
+        <div class="black whitepiece">♜</div>
+        <div class="white whitepiece">♞</div>
+        <div class="black whitepiece">♝</div>
+        <div class="white whitepiece">♛</div>
+        <div class="black whitepiece">♚</div>
+        <div class="white whitepiece">♝</div>
+        <div class="black whitepiece">♞</div>
+        <div class="white whitepiece">♜</div>
+
+    </div>
+
+</body>
+</html>
