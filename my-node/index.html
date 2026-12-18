@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+
+    <style>
+        body {
+            background: lightblue;
+            font-family: Arial;
+            text-align: center;
+            padding: 50px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background: green;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to My Website</h1>
+    <p>Enter your name below</p>
+
+    <input type="text" id="name" placeholder="Enter your name">
+    <button onclick="greet()">Submit</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        function greet() {
+            let name = document.getElementById("name").value;
+
+            document.getElementById("result").textContent =
+                "Welcome, " + name + "!";
+        }
+    </script>
+
+</body>
+</html>
